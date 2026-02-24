@@ -1,0 +1,39 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="dashboard">
+<h2>Welcome {{user.name}}</h2>
+
+<div class="grid">
+
+<div class="card-box">
+<h3>Account</h3>
+<p>{{user.acctno}}</p>
+</div>
+
+<div class="card-box">
+<h3>Balance</h3>
+<p>₹ {{user.balance}}</p>
+</div>
+
+<div class="card-box">
+<form action="/deposit" method="post">
+<input name="amount" placeholder="Deposit amount" required>
+<button>Deposit</button>
+</form>
+</div>
+
+<div class="card-box">
+<form action="/withdraw" method="post">
+<input name="amount" placeholder="Withdraw amount" required>
+<button>Withdraw</button>
+</form>
+</div>
+
+</div>
+
+<br>
+<a href="/history">Transaction History</a> |
+<a href="/logout">Logout</a>
+</div>
+
+<script src="/static/script.js"></script>
